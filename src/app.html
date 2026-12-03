@@ -363,19 +363,19 @@ details[open] summary::after { content: "\2212"; }
   <section class="view" id="view-watch" hidden>
     <header>
       <h1 tabindex="-1">Watch the video</h1>
-      <p class="lede">You may need to login again if it shows you need to make a purchase.</p>
+      <p class="lede">The videos moved off Vimeo to a new site. Sign in with the login below, then pick this week's video from the Soul Care series.</p>
     </header>
     <div class="panel">
       <div class="login">
         <div class="login-row"><span><span class="k">Login</span><span class="v" id="watch-login">info@riverhouseministries.com</span></span><button type="button" class="btn quiet" data-copy="watch-login">Copy</button></div>
-        <div class="login-row"><span><span class="k">Password</span><span class="v" id="watch-pass">SoulTrain2026!</span></span><button type="button" class="btn quiet" data-copy="watch-pass">Copy</button></div>
+        <div class="login-row"><span><span class="k">Password</span><span class="v" id="watch-pass">RiverHouse2027!</span></span><button type="button" class="btn quiet" data-copy="watch-pass">Copy</button></div>
       </div>
     </div>
     <div class="panel" style="margin-top:12px">
       <span class="cap" id="watch-when"></span>
       <h2 id="watch-title" style="margin:0;font-family:var(--font-display);font-size:1.5rem;line-height:1.15"></h2>
       <p id="watch-sub"></p>
-      <a class="btn watch" id="watch-link" href="#" target="_blank" rel="noopener">Watch on Vimeo</a>
+      <a class="btn watch" id="watch-link" href="#" target="_blank" rel="noopener">Watch the video</a>
     </div>
     <h2 class="cap" style="margin:20px 0 8px">Coming up</h2>
     <ul id="watch-next"></ul>
@@ -954,12 +954,12 @@ details[open] summary::after { content: "\2212"; }
 
   /* ---------- watch video: one video per house church night, switching on the Friday after the previous night ---------- */
   var VIDEOS = [
-    { title: "Family Sin Patterns", url: "https://vimeo.com/ondemand/2025soulcarevideos/1123693276?autoplay=1" },
-    { title: "Forgiveness", url: "https://vimeo.com/ondemand/2025soulcarevideos/1123694442?autoplay=1" },
-    { title: "Healing Wounds", url: "https://vimeo.com/ondemand/2025soulcarevideos/1123695454?autoplay=1" },
-    { title: "Fear", url: "https://vimeo.com/ondemand/2025soulcarevideos/1123696940?autoplay=1" },
-    { title: "Deliverance (Part 1)", url: "https://vimeo.com/ondemand/2025soulcarevideos/1123698023?autoplay=1" },
-    { title: "Deliverance (Part 2)", url: "https://vimeo.com/ondemand/2025soulcarevideos/1123699286?autoplay=1" }
+    { title: "Family Sin Patterns", url: "https://renewalinternationalvideos.vhx.tv/browse" },
+    { title: "Forgiveness", url: "https://renewalinternationalvideos.vhx.tv/browse" },
+    { title: "Healing Wounds", url: "https://renewalinternationalvideos.vhx.tv/browse" },
+    { title: "Fear", url: "https://renewalinternationalvideos.vhx.tv/browse" },
+    { title: "Deliverance (Part 1)", url: "https://renewalinternationalvideos.vhx.tv/browse" },
+    { title: "Deliverance (Part 2)", url: "https://renewalinternationalvideos.vhx.tv/browse" }
   ];
   var VIDEO_FIRST_NIGHT = "2026-10-29"; /* the first night that has a video; the Oct 15 night was yumm bowls */
   var videoNights = allIso.filter(function (iso) { return iso >= VIDEO_FIRST_NIGHT && !SKIP_DATES[iso]; });
