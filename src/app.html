@@ -961,7 +961,7 @@ details[open] summary::after { content: "\2212"; }
     { title: "Deliverance (Part 1)", url: "https://renewalinternationalvideos.vhx.tv/browse" },
     { title: "Deliverance (Part 2)", url: "https://renewalinternationalvideos.vhx.tv/browse" }
   ];
-  var VIDEO_FIRST_NIGHT = "2026-10-29"; /* the first night that has a video; the Oct 15 night was yumm bowls */
+  var VIDEO_FIRST_NIGHT = "2026-11-12"; /* first video night; moved from Oct 29 so each video shifts one night later (Forgiveness on Dec 3) */
   var videoNights = allIso.filter(function (iso) { return iso >= VIDEO_FIRST_NIGHT && !SKIP_DATES[iso]; });
   function nightLabel(iso) {
     return new Date(iso + "T00:00:00Z").toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric", timeZone: "UTC" });
